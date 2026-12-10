@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/simpleble/simpleble/main/docs/public/simpleBLE-logo.png">
-    <img src="https://raw.githubusercontent.com/simpleble/simpleble/main/docs/public/simpleBLE-logo-dark.png" alt="SimpleBLE" width="360">
+    <source media="(prefers-color-scheme: dark)" srcset="https://docs.simpleble.org/simpleBLE-logo.png">
+    <img src="https://docs.simpleble.org/simpleBLE-logo-dark.png" alt="SimpleBLE" width="360">
   </picture>
 </p>
 
@@ -28,7 +28,7 @@ FMX, or Lazarus forms on the main thread.
 - **Commercial support:** Visit [simpleble.org](https://simpleble.org/?utm_source=github&utm_medium=referral&utm_campaign=simpledelphible_readme&utm_content=support) or [email us](mailto:contact@simpleble.org) about licensing and professional services.
 - **Community:** Ask questions and share projects in [GitHub Discussions](https://github.com/simpleble/simpleble/discussions).
 - **Dongl:** Prototype and ship with the [official SimpleBLE USB adapter](https://www.simpleble.org/dongl?utm_source=github&utm_medium=referral&utm_campaign=simpledelphible_readme&utm_content=support).
-- **Contribute:** Send changes to [simpleble/simpleble](https://github.com/simpleble/simpleble/tree/main/simpledelphible); the [development guide](https://github.com/simpleble/simpleble/blob/main/docs/extras/simpledelphible-development.md) covers builds and tests.
+- **Contribute:** Send changes to [simpleble/simpleble](https://github.com/simpleble/simpleble/tree/main/simpledelphible).
 
 ## Get started
 
@@ -212,13 +212,12 @@ SimpleDelphiBLE follows SimpleBLE's release versions. Stable releases use
 
 ## License
 
-SimpleDelphiBLE follows the [SimpleBLE license](https://github.com/simpleble/simpleble/blob/main/LICENSE.md),
-the Business Source License 1.1 (BUSL-1.1). It is free for non-commercial use,
-and commercial use needs a commercial license. We offer free commercial licenses
-for small projects and early-stage companies: [email us](mailto:contact@simpleble.org)
-or [leave us a message](https://www.simpleble.org/contact?utm_source=github&utm_medium=referral&utm_campaign=simpledelphible_readme&utm_content=license) to discuss your use
-case. Commercial licenses carry no royalties or revenue sharing; see the
-[licensing page](https://docs.simpleble.org/licensing?utm_source=github&utm_medium=referral&utm_campaign=simpledelphible_readme&utm_content=license) for terms.
+SimpleDelphiBLE is licensed under the [Noncommercial Source License 1.0 (NCSL-1.0)](https://github.com/simpleble/simpleble/blob/main/LICENSE.md).
+It is free for personal and community projects, education, open research, and
+evaluation; commercial or operational use requires a commercial license. See
+[pricing](https://www.simpleble.org/pricing?utm_source=github&utm_medium=referral&utm_campaign=simpledelphible_readme&utm_content=license)
+or the [licensing page](https://docs.simpleble.org/licensing?utm_source=github&utm_medium=referral&utm_campaign=simpledelphible_readme&utm_content=license)
+for details.
 
 ---
 
